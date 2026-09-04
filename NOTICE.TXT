@@ -1,0 +1,3 @@
+The Quake shared library sources are licensed under the GPLv2 license, see the LICENSE file.
+
+The Android Java files are licensed under the Apache 2.0 license, see the comments in each source file.
